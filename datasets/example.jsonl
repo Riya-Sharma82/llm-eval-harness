@@ -1,0 +1,5 @@
+{"prompt": "What is the capital of France? Answer with just the city name.", "expected": "Paris", "tags": "geography"}
+{"prompt": "What is 2+2? Answer with just the number.", "expected": "4", "tags": "math"}
+{"prompt": "Name the largest planet in our solar system. Just the name.", "expected": "Jupiter", "tags": "science"}
+{"prompt": "What language is CPython written in? One word.", "expected": "C", "tags": "tech"}
+{"prompt": "What is the chemical symbol for gold?", "expected": "Au", "tags": "science"}
